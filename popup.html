@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X View Filter Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>X View Filter</h1>
+    <p class="subtitle">Filter posts by minimum view count</p>
+
+    <div class="settings">
+      <label for="minViews">Minimum Views:</label>
+      <select id="minViews">
+        <option value="0">Show All</option>
+        <option value="1000">1K+ views</option>
+        <option value="5000">5K+ views</option>
+        <option value="10000">10K+ views</option>
+        <option value="50000">50K+ views</option>
+        <option value="100000">100K+ views</option>
+        <option value="500000">500K+ views</option>
+        <option value="1000000">1M+ views</option>
+      </select>
+
+      <div class="custom-input">
+        <label for="customViews">Custom (optional):</label>
+        <input type="number" id="customViews" placeholder="Enter custom view count" min="0">
+      </div>
+
+      <button id="saveBtn">Save Settings</button>
+
+      <div id="status" class="status"></div>
+    </div>
+
+    <div class="info">
+      <p><strong>Current Filter:</strong> <span id="currentFilter">Loading...</span></p>
+      <p class="note">Changes apply immediately to X tabs</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
